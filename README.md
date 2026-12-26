@@ -2,9 +2,7 @@
 
 This dark theme adapts the palette from [zigmoo’s Amber Console](https://github.com/zigmoo/omarchy-amber-console-theme) and adds four Stillframe wallpapers. Each wallpaper has a silent intro that settles into the desktop image.
 
-[![Telemetry, Filament, Foundry, Solitude](screenshots/gallery.webp)](screenshots/intros.mp4)
-
-[Watch the four intros together](screenshots/intros.mp4)
+![Telemetry, Filament, Foundry, Solitude](screenshots/gallery.webp)
 
 ## Install
 
